@@ -203,6 +203,7 @@ cython_debug/
 
 # Project-local runtime data
 data/*.db
+!data/crawler.db
 data/*.db-shm
 data/*.db-wal
 data/testdbs/
