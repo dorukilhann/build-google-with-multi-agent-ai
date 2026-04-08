@@ -233,3 +233,7 @@ The automated suite covers:
 - No JavaScript rendering or browser automation for dynamic pages.
 - No distributed scheduler, durable task queue, or persistent inverted-index service.
 - The search model is lexical only and does not use link analysis, freshness, or semantic ranking.
+
+## Author
+
+Doruk Ilhan 820220323 GitHub: [https://github.com/dorukilhann/build-google-with-multi-agent-ai](https://github.com/dorukilhann/build-google-with-multi-agent-ai)
